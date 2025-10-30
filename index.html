@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Widget Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        h1 {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Chat Widget Test Page</h1>
+    <p>This page is used to test the Leena chat widget. The chat widget should load automatically when the page loads.</p>
+    <p>Look for the chat widget icon/button in the bottom corner of the page.</p>
+    
+    <div style="background: #e7f3ff; border: 1px solid #2196F3; padding: 15px; margin: 20px 0; border-radius: 5px;">
+        <h3 style="margin-top: 0;">🔒 HTTPS Server Setup</h3>
+        <p style="margin-bottom: 5px;"><strong>This page requires HTTPS due to Content Security Policy restrictions.</strong></p>
+        <p style="margin-bottom: 5px;">An HTTPS server has been set up for you. Access this page at:</p>
+        <p style="background: #fff; padding: 10px; border-radius: 3px; font-family: monospace; font-weight: bold; color: #2196F3;">
+            <a href="https://localhost:8443/testingwid.html" target="_blank">https://localhost:8443/testingwid.html</a>
+        </p>
+        <p style="margin-top: 10px; margin-bottom: 5px; font-size: 0.9em; color: #666;">
+            <strong>Note:</strong> Your browser will show a security warning because this uses a self-signed certificate. 
+            This is normal for local testing. Click "Advanced" → "Proceed to localhost" to continue.
+        </p>
+    </div>
+
+    <script defer>
+        function loadChatWidget() {
+          chatteron.init({
+            clientId: "Guc9tviQgj2lI9V8vhrcG",
+          });
+        }
+    </script>
+    <script defer src="https://staging-web.leena.ai/scripts/sdk.js" onload="loadChatWidget();">
+    </script>
+</body>
+</html>
+
